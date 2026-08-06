@@ -7,6 +7,10 @@
   <a href="mailto:utkarsh2024@iisc.ac.in">📧 Email</a>
 </p>
 
+<p align="center">
+  <img src="https://github.com/USharma002/futaba-renderer/raw/main/assets/chess.png" alt="Futaba GPU Path Tracer - Chess Render" width="100%">
+</p>
+
 ---
 
 ### 👨‍💻 About Me
