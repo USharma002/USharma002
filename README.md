@@ -1,39 +1,29 @@
-<h1 align="center">Hi 👋, I'm Utkarsh Sharma</h1>
-<h3 align="center">Machine Learning Engineer @ Netradyne | Graphics & AI Research</h3>
+<h1 align="center">Utkarsh Sharma</h1>
+<p align="center">Machine Learning Engineer at Netradyne · Rendering and graphics research</p>
 
 <p align="center">
-  <a href="https://usharma002.github.io">🌐 Website</a> •
-  <a href="https://www.linkedin.com/in/utkarsh-sharma-83883a216/">💼 LinkedIn</a> •
-  <a href="mailto:utkarsh2024@iisc.ac.in">📧 Email</a>
+  <a href="https://usharma002.github.io">Website</a> •
+  <a href="https://www.linkedin.com/in/utkarsh-sharma-83883a216/">LinkedIn</a> •
+  <a href="mailto:utkarsh2024@iisc.ac.in">Email</a>
 </p>
 
 <p align="center">
-  <img src="https://github.com/USharma002/futaba-renderer/raw/main/assets/chess.png" alt="Futaba GPU Path Tracer - Chess Render" width="100%">
+  <img src="https://usharma002.github.io/futaba-renderer/images/chess_hero.jpg" alt="Chess scene rendered with Futaba" width="100%">
 </p>
 
----
+### About
 
-### 👨‍💻 About Me
+I'm a machine learning engineer at Netradyne, where I work on telematics and risk prediction models. I did my M.Tech in Computer Science at IISc Bangalore.
 
-I'm a Machine Learning Engineer and an M.Tech Computer Science graduate from **IISc Bangalore**. My expertise lies at the intersection of **High-Performance Computing (HPC)**, **Computer Graphics**, and **Deep Learning**. I am passionate about building renderers, finding gradient of those renderers, and exploring modern 3D vision architectures.
+Outside work I build renderers. I'm mostly interested in physically based rendering, path guiding and differentiable rendering, and I write notes on rendering and ML on [my website](https://usharma002.github.io).
 
-- 💼 **Currently working on:** AI-driven telematics and risk predictive modeling at Netradyne.
-- 🔬 **Research Focus:** Path Guiding and Differentiable Rendering.
-- 🎓 **Education:** M.Tech in CSE at IISc Bangalore
-- 📝 **Notes:** [USharma Notes](https://usharma002.github.io) --- Deep dives into Rendering, ML theory, and implementation.
-- 🎯 **Interests:** Physically Based Rendering (PBR), Differentiable Rendering, Generative Models, and Optimization.
+### Projects
 
----
+- **[Futaba](https://github.com/USharma002/futaba-renderer)**: a GPU path tracer in C++ and CUDA using OptiX, with an interactive viewer and denoising.
+- **[Nabla Renderer](https://github.com/USharma002/nabla-renderer)**: a differentiable renderer written from scratch in PyTorch, with Path Replay Backpropagation and Radiative Backpropagation for inverse rendering.
+- **[Neural Path Guiding](https://github.com/USharma002/py-neural-path-guiding)**: neural path guiding in Mitsuba 3 and PyTorch, with 2–4× lower variance on difficult scenes.
 
-### 🚀 Featured Projects
-
-- **[Futaba: Hardware-Accelerated GPU Path Tracer](https://github.com/USharma002/futaba-renderer):** A GPU-accelerated path tracer built in C++/CUDA with NVIDIA OptiX hardware ray tracing, an interactive OpenGL viewport, and an AI denoiser.
-- **[Nabla Renderer](https://github.com/USharma002/nabla-renderer):** A differentiable, physically-based renderer built from scratch in PyTorchwith memory-efficient Path Replay (PRB) & Radiative Backpropagation (RB) estimators for inverse rendering.
-- **[Neural Path Guiding for Path Tracing](https://github.com/USharma002/py-neural-path-guiding):** A modular neural path-guiding framework in Mitsuba 3 and PyTorch, validating 2-4x variance reduction in complex scenes.
-
----
-
-### 📚 Recent Blog Posts
+### Recent posts
 
 <!-- BLOG-POST-LIST:START -->
 - [Introduction to Differentiable Rendering](https://usharma002.github.io/posts/intro-to-differentiable-rendering/)
@@ -42,9 +32,7 @@ I'm a Machine Learning Engineer and an M.Tech Computer Science graduate from **I
 - [3D Reconstruction with 3DGS, NeRF, and Their Variants](https://usharma002.github.io/posts/3d-reconstruction/)
 <!-- BLOG-POST-LIST:END -->
 
----
-
-### 🛠️ Tech Stack
+### Tools
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" title="Python"/>
